@@ -39,6 +39,6 @@
 ---
 
 ### 📫 Thông tin liên hệ
-- ✉️ Email: dangvochungkhanh@gmail.cóm
+- ✉️ Email: dangvochungkhanh@gmail.com
 
 <br>
